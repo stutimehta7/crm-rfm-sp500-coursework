@@ -1,0 +1,18 @@
+,reason_category,reason_detail,stage
+APP,incomplete history,70 missing days (first price 2021-04-15),1.2 validation
+CEG,incomplete history,263 missing days (first price 2022-01-19),1.2 validation
+COIN,incomplete history,69 missing days (first price 2021-04-14),1.2 validation
+EXE,incomplete history,26 missing days (first price 2021-02-10),1.2 validation
+FDXF,no data,no data downloaded for this ticker,1.2 validation
+FERG,volume error,27 zero and 0 negative volume days,1.2 validation
+GEHC,incomplete history,492 missing days (first price 2022-12-15),1.2 validation
+GEV,incomplete history,812 missing days (first price 2024-03-27),1.2 validation
+HONA,no data,no data downloaded for this ticker,1.2 validation
+HOOD,incomplete history,143 missing days (first price 2021-07-29),1.2 validation
+Q,no data,no data downloaded for this ticker,1.2 validation
+RDDT,incomplete history,808 missing days (first price 2024-03-21),1.2 validation
+SNDK,no data,no data downloaded for this ticker,1.2 validation
+SOLV,incomplete history,811 missing days (first price 2024-03-26),1.2 validation
+SW,volume error,424 zero and 0 negative volume days,1.2 validation
+VLTO,incomplete history,692 missing days (first price 2023-10-04),1.2 validation
+VYLR,no data,no data downloaded for this ticker,1.2 validation

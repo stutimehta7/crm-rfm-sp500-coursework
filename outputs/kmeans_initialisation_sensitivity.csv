@@ -1,0 +1,8 @@
+,Risk/return,Trading activity
+k,3.0,3.0
+50-start inertia,461.179,796.614
+Single-start inertia min,461.179,796.614
+Single-start inertia max,461.37,916.201
+Single-start inertia std,0.056,35.701
+Proportion matching reference inertia,0.4,0.05
+Mean ARI against reference,0.995,0.655

@@ -1,0 +1,30 @@
+{
+  "retrieval_date_of_ticker_list": "2026-12-01",
+  "study_start": "2021-01-01",
+  "study_end_exclusive": "2025-01-01",
+  "observation_date": "2024-12-31",
+  "weekly_observations_per_share": 207,
+  "n_constituents_in_list": 503,
+  "n_excluded_validation": 17,
+  "n_excluded_no_event": 0,
+  "n_common_valid_shares": 486,
+  "selected_k": {
+    "rr_ward": 3,
+    "act_ward": 3,
+    "rr_km": 3,
+    "act_km": 3
+  },
+  "random_seed": 42,
+  "kmeans_n_init": 50,
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "yfinance": "0.2.66"
+  },
+  "calculation_version": "v1.0"
+}
